@@ -1,0 +1,24 @@
+{
+	"name": "fcc-learn-npm-package-json",
+	"version": "1.1.0",
+	"description": "A project learning about Back-end Development and APIs by freeCodeCamp.",
+	"homepage": "https://github.com/freeCodeCamp/boilerplate-npm#readme",
+	"bugs": {
+		"url": "https://github.com/freeCodeCamp/boilerplate-npm/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/freeCodeCamp/boilerplate-npm.git"
+	},
+	"license": "MIT",
+	"author": "trungtrinh",
+	"keywords": [ "freeCodeCamp", "Back-end Development and APIs" ],
+	"type": "commonjs",
+	"main": "server.js",
+	"scripts": {
+		"start": "node server.js"
+	},
+	"dependencies": {
+		"express": "^4.14.0"
+	}
+}
